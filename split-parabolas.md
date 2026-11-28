@@ -56,4 +56,6 @@ The verifier builds the two field parabolas, computes the row labels, lifts to i
 | 17 | 85 | 1,152 | 1,237 | 765,703 |
 | 19 | 95 | 1,800 | 1,895 | 1,796,460 |
 
+A separate three-level verifier builds the $p=3$, $m_i=4,6,9$ chain. It changes the basis of the middle field from cubic over $\mathbb F_9$ to quadratic over $\mathbb F_{27}$ and applies the previously fixed encoding on the low digits of the final block. After spacing, the three block sizes are 27, 80, and 6,350. Sorting all **20,849,653** unordered integer sums certifies uniqueness. The cumulative counts are 27, 107, and 6,457 through $19\cdot6^8$, $19\cdot6^{12}$, and $19\cdot6^{18}$. [Three-level verifier](split_chain.py)
+
 The two-checkpoint result is unconditional for all sufficiently large primes, and the finite-chain construction is uniform in $p$ for each fixed $J$. H1 requires one lower envelope up to every horizon. The logarithms of consecutive checkpoints here have limiting ratio $3/2$, and increasing $J$ also changes the first checkpoint. The proof supplies no near-square-root bound throughout those gaps. [Exact verifier](split_parabolas.py) · [H1 statement](lean/Erdos39.erdos_39.R1.lean)
